@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 10,
+    "currency": "USD",
+    "features": [
+      "Gym floor access",
+      "Cardio machines",
+      "Locker room access",
+      "Limited hours (6 AM - 10 PM)",
+      "Free water refill station",
+      "Basic fitness orientation session",
+      "Access to stretching area"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 20,
+    "currency": "USD",
+    "features": [
+      "Full gym access",
+      "Strength + cardio equipment",
+      "Group classes",
+      "Locker + shower access",
+      "Extended hours (5 AM - 11 PM)",
+      "Free diet consultation",
+      "Access to fitness tracking app",
+      "Monthly body composition check"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 35,
+    "currency": "USD",
+    "features": [
+      "24/7 gym access",
+      "Personal trainer support",
+      "Custom workout plan",
+      "All group classes",
+      "Sauna & recovery zone",
+      "Protein shake daily",
+      "Weekly personal coaching session",
+      "Priority equipment booking",
+      "VIP lounge access"
+    ]
+  }
+]
